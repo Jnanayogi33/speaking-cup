@@ -3,7 +3,7 @@
   "name": "Castle Wars 城堡大戰",
   "short_name": "Castle Wars",
   "description": "Say the word on a charging soldier to shoot him down. Speech practice game designed by Joshua.",
-  "start_url": "./",
+  "start_url": "index.html",
   "scope": "./",
   "display": "standalone",
   "orientation": "any",

@@ -1,6 +1,6 @@
 // Lets Castle Wars open as an app without internet (tap mode); always tries the newest version first.
-const CACHE = 'castle-wars-v1';
-const FILES = ['./', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png', './icon-maskable-512.png', './apple-touch-icon.png'];
+const CACHE = 'castle-wars-v2';
+const FILES = ['./index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png', './icon-maskable-512.png', './apple-touch-icon.png'];
 self.addEventListener('install', e => { e.waitUntil(caches.open(CACHE).then(c => c.addAll(FILES))); self.skipWaiting(); });
 // only clear this game's old caches; Grandpa's Speaking Cup shares the website and keeps its own
 self.addEventListener('activate', e => { e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => k.startsWith('castle-wars-') && k !== CACHE).map(k => caches.delete(k))))); self.clients.claim(); });
